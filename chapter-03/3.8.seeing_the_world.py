@@ -1,0 +1,16 @@
+countries_to_visit = ["Italy", "Germany", "Spain"]
+
+print(countries_to_visit)
+print(sorted(countries_to_visit))
+print(countries_to_visit)
+reversed = sorted(countries_to_visit, reverse=True)
+print(reversed)
+print(countries_to_visit)
+countries_to_visit.reverse()
+print(countries_to_visit)
+countries_to_visit.reverse()
+print(countries_to_visit)
+countries_to_visit.sort()
+print(countries_to_visit)
+countries_to_visit.sort(reverse=True)
+print(countries_to_visit)
